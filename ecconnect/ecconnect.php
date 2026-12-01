@@ -17,7 +17,7 @@ require_once __DIR__ . '/classes/EcconnectUpdate.php';
 
 class Ecconnect extends Module
 {
-    const VERSION = '0.11.0';
+    const VERSION = '0.11.1';
     const TABLE = 'ecconnect_auth';
 
     public function __construct()

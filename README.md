@@ -34,6 +34,7 @@ Ruční cesta funguje dál: nahrát novější `ecconnect.zip` přes Nahrát mod
 z tohoto repozitáře, takže se nedá přesměrovat jinam. Vydání jsou neměnná (GitHub release immutability).
 
 ## Změny
+- **0.11.1:** zkušební vydání – první aktualizace tlačítkem Aktualizovat ve Správci modulů; kód beze změny.
 - **0.11.0:** nový název **MCP Hub Connect** (dříve EC Connect; technický název `ecconnect` beze změny) a nové logo;
   nové verze nabízí Správce modulů PrestaShopu (`actionListModules`, `update.json`, kontrola nejvýš 1× za 12 h,
   tlačítko „Zkontrolovat aktualizaci“); odkaz na starý testovací Hub nahrazen obecným pokynem; zdroj přesunut
